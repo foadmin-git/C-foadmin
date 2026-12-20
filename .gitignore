@@ -1,0 +1,24 @@
+# 环境配置（含数据库密码等敏感信息）
+.env
+**/.env
+
+# 前端依赖与构建缓存
+admin/node_modules/
+admin/dist/
+admin/.vite/
+
+# 运行时上传文件
+dotnet-serve/runtime/
+
+# 本地 .NET SDK 与安装脚本
+.dotnet/
+dotnet-install.ps1
+
+# .NET 构建产物
+dotnet-serve/bin/
+dotnet-serve/obj/
+dotnet-serve/publish/
+
+# 系统文件
+.DS_Store
+Thumbs.db
